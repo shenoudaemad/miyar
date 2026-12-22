@@ -1,0 +1,12 @@
+# ROCm 6.3.4 - supported AMD Radeon hardware (AMD Radeon GPU support matrix)
+# source: https://rocm.docs.amd.com/projects/radeon-ryzen/en/docs-6.3.4/docs/compatibility/native_linux/native_linux_compatibility.html
+# captured: 2026-12-22
+
+Supported AMD Radeon Hardware for ROCm 6.3.4 (Radeon Software for Linux 22.04 24.04):
+  AMD Radeon RX 7900 XTX
+  AMD Radeon RX 7900 XT
+  AMD Radeon RX 7900 GRE
+  AMD Radeon PRO W7900
+  AMD Radeon PRO W7900 Dual Slot
+  AMD Radeon PRO W7800
+  AMD Radeon PRO W7800 48GB
