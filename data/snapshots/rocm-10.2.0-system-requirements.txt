@@ -1,0 +1,43 @@
+# ROCm system requirements - supported GPU table (current release)
+# source: https://rocm.docs.amd.com/projects/install-on-linux/en/develop/reference/system-requirements.html
+# captured: 2026-12-22
+
+amdgpu driver versions listed by the ROCm 10.2.0 matrix: 31.70.1 31.70.0 [*] 31.60.0 31.50.0 31.40.1 31.40.0 31.30.0 31.20.0 31.10.0 30.30.3 30.30.2 30.30.1 30.30.0
+Adrenalin driver version: 26.11.2
+Windows: Windows 11 25H2
+
+AMD Instinct MI355X | CDNA4 | gfx950 | supported
+AMD Instinct MI350X | CDNA4 | gfx950 | supported
+AMD Instinct MI325X | CDNA3 | gfx942 | supported
+AMD Instinct MI300X | CDNA3 | gfx942 | supported
+AMD Instinct MI300A | CDNA3 | gfx942 | supported
+AMD Instinct MI250X | CDNA2 | gfx90a | supported
+AMD Instinct MI250 | CDNA2 | gfx90a | supported
+AMD Instinct MI210 | CDNA2 | gfx90a | supported
+AMD Instinct MI100 | CDNA | gfx908 | supported
+AMD Instinct MI50 | GCN5.1 | gfx906 | unsupported
+AMD Instinct MI25 | GCN5.0 | gfx900 | unsupported
+AMD Radeon AI PRO R9700 | RDNA4 | gfx1201 | supported
+AMD Radeon AI PRO R9600D | RDNA4 | gfx1201 | supported
+AMD Radeon PRO V710 | RDNA3 | gfx1101 | supported
+AMD Radeon PRO W7900 Dual Slot | RDNA3 | gfx1100 | supported
+AMD Radeon PRO W7900 | RDNA3 | gfx1100 | supported
+AMD Radeon PRO W7800 48GB | RDNA3 | gfx1100 | supported
+AMD Radeon PRO W7800 | RDNA3 | gfx1100 | supported
+AMD Radeon PRO W7700 | RDNA3 | gfx1101 | supported
+AMD Radeon PRO W6800 | RDNA2 | gfx1030 | supported
+AMD Radeon PRO V620 | RDNA2 | gfx1030 | supported
+AMD Radeon PRO VII | GCN5.1 | gfx906 | unsupported
+AMD Radeon RX 9070 XT | RDNA4 | gfx1201 | supported
+AMD Radeon RX 9070 GRE | RDNA4 | gfx1201 | supported
+AMD Radeon RX 9070 | RDNA4 | gfx1201 | supported
+AMD Radeon RX 9060 XT LP | RDNA4 | gfx1200 | supported
+AMD Radeon RX 9060 XT | RDNA4 | gfx1200 | supported
+AMD Radeon RX 9060 | RDNA4 | gfx1200 | supported
+AMD Radeon RX 7900 XTX | RDNA3 | gfx1100 | supported
+AMD Radeon RX 7900 XT | RDNA3 | gfx1100 | supported
+AMD Radeon RX 7900 GRE | RDNA3 | gfx1100 | supported
+AMD Radeon RX 7800 XT | RDNA3 | gfx1101 | supported
+AMD Radeon RX 7700 XT | RDNA3 | gfx1101 | supported
+AMD Radeon RX 7700 | RDNA3 | gfx1101 | supported
+AMD Radeon VII | GCN5.1 | gfx906 | unsupported
