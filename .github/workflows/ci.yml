@@ -1,0 +1,49 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Unit and integration tests
+        run: cargo test --all-targets
+      - name: Rebuild the compatibility database and fail if it changed
+        run: |
+          python3 tools/build_compat_db.py
+          git diff --exit-code data/
+      - name: Fixtures are reproducible
+        run: |
+          python3 tools/make_fixtures.py
+          git diff --exit-code fixtures/
+
+  build:
+    needs: test
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            artifact: miyar-x86_64-linux
+          - os: windows-latest
+            target: x86_64-pc-windows-gnu
+            artifact: miyar-x86_64-windows
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build release
+        run: cargo build --release --target ${{ matrix.target }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: |
+            target/${{ matrix.target }}/release/miyar
+            target/${{ matrix.target }}/release/miyar.exe
+          if-no-files-found: ignore
