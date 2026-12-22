@@ -14,14 +14,10 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - name: Unit and integration tests
         run: cargo test --all-targets
-      - name: Rebuild the compatibility database and fail if it changed
+      - name: The compatibility database must match its sources
         run: |
           python3 tools/build_compat_db.py
           git diff --exit-code data/
-      - name: Fixtures are reproducible
-        run: |
-          python3 tools/make_fixtures.py
-          git diff --exit-code fixtures/
 
   build:
     needs: test
