@@ -1,0 +1,96 @@
+kind	family	name	arch	gfx	igpu	platform	aliases	notes	source
+cpu	cpu	AMD EPYC 9005 series (Zen 5, SP5)	Zen 5			SP5 (server)	9655;9755;9965;amd epyc 9005 series (zen 5, sp5)	k10temp covers Family 1Ah (present in Linux v6.6 sources, absent in v6.1); amd_pstate (CPPC) available in Linux v6.1+ sources	https://www.amd.com/en/products/processors/server/epyc/9005-series/amd-epyc-9655.html
+gpu	instinct	AMD Instinct MI100	CDNA	gfx908			mi100		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI210	CDNA2	gfx90a			mi210		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI25	GCN5.0	gfx900			mi25		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI250	CDNA2	gfx90a			mi250		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI250X	CDNA2	gfx90a			mi250x		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI300A	CDNA3	gfx942			mi300a		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI300X	CDNA3	gfx942			mi300x		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI325X	CDNA3	gfx942			mi325x		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI350P	CDNA4	gfx950			mi350p		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI350X	CDNA4	gfx950			mi350x		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI355X	CDNA4	gfx950			mi355x		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI50 (16GB)	GCN5.1	gfx906			mi50 (16gb);mi50(16gb)		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI6	GCN4.0	gfx803			mi6		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI60	GCN5.1	gfx906			mi60		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	instinct	AMD Instinct MI8	GCN3.0	gfx803			mi8		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	pro	AMD Radeon AI PRO R9600	RDNA4	gfx1201			ai pro r9600;aipror9600		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	pro	AMD Radeon AI PRO R9600D	RDNA4	gfx1201			ai pro r9600d;aipror9600d		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	pro	AMD Radeon AI PRO R9700	RDNA4	gfx1201			ai pro r9700;aipror9700		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	pro	AMD Radeon AI PRO R9700S	RDNA4	gfx1201			ai pro r9700s;aipror9700s		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 7600	RDNA3	gfx1102			rx 7600;rx7600		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 7700	RDNA3	gfx1101			rx 7700;rx7700		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 7700 XT	RDNA3	gfx1101			rx 7700 xt;rx7700xt		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 7800 XT	RDNA3	gfx1101			rx 7800 xt;rx7800xt		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 7900 GRE	RDNA3	gfx1100			rx 7900 gre;rx7900gre		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 7900 XT	RDNA3	gfx1100			rx 7900 xt;rx7900xt		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 7900 XTX	RDNA3	gfx1100			rx 7900 xtx;rx7900xtx		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 9050	RDNA4	gfx1200			rx 9050;rx9050		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 9050 (4GB)	RDNA4	gfx1200			rx 9050 (4gb);rx9050(4gb)		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 9060	RDNA4	gfx1200			rx 9060;rx9060		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 9060 XT	RDNA4	gfx1200			rx 9060 xt;rx9060xt		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 9060 XT LP	RDNA4	gfx1200			rx 9060 xt;rx 9060 xt lp;rx9060xtlp		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 9070	RDNA4	gfx1201			rx 9070;rx9070		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 9070 GRE	RDNA4	gfx1201			rx 9070 gre;rx9070gre		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon RX 9070 XT	RDNA4	gfx1201			rx 9070 xt;rx9070xt		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	cpu	AMD Ryzen 1000/2000 series (Zen/Zen+, desktop)	Zen / Zen+			AM4: X570, B550, A520, X470, B450, X370, B350, A320	1700;1800x;2600;2700x;amd ryzen 1000/2000 series (zen/zen+, desktop)	k10temp covers Family 17h (present in Linux v6.1 sources); amd_pstate (CPPC) available in Linux v6.1+ sources	https://www.amd.com/en/products/processors/chipsets/am4.html
+cpu	apu	AMD Ryzen 3 205	RDNA3	gfx1103	Radeon 740M		ryzen 3 205;ryzen3205	APU with integrated Radeon 740M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 3 210	RDNA3	gfx1103	Radeon 740M		ryzen 3 210;ryzen3210	APU with integrated Radeon 740M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	cpu	AMD Ryzen 3000 series (Zen 2, desktop)	Zen 2			AM4: X570, B550, A520, X470, B450, X370, B350, A320	3600;3700x;3900x;3950x;amd ryzen 3000 series (zen 2, desktop)	k10temp covers Family 17h (present in Linux v6.1 sources); amd_pstate (CPPC) available in Linux v6.1+ sources	https://www.amd.com/en/products/processors/chipsets/am4.html
+cpu	apu	AMD Ryzen 5 125	RDNA3	gfx1103	Radeon 740M		ryzen 5 125;ryzen5125	APU with integrated Radeon 740M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 5 PRO 215	RDNA3	gfx1103	Radeon 740M		ryzen 5 pro 215;ryzen5pro215	APU with integrated Radeon 740M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 5 216	RDNA3	gfx1103	Radeon 740M		ryzen 5 216;ryzen5216	APU with integrated Radeon 740M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 5 220	RDNA3	gfx1103	Radeon 740M		ryzen 5 220;ryzen5220	APU with integrated Radeon 740M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 5 224	RDNA3	gfx1103	Radeon 760M		ryzen 5 224;ryzen5224	APU with integrated Radeon 760M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 5 225	RDNA3	gfx1103	Radeon 760M		ryzen 5 225;ryzen5225	APU with integrated Radeon 760M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 5 230	RDNA3	gfx1103	Radeon 760M		ryzen 5 230;ryzen5230	APU with integrated Radeon 760M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 5 240	RDNA3	gfx1103	Radeon 760M		ryzen 5 240;ryzen5240	APU with integrated Radeon 760M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 5 330	RDNA3.5	gfx1152	Radeon 820M		ryzen ai 5 330;ryzenai5330	APU with integrated Radeon 820M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 5 340	RDNA3.5	gfx1152	Radeon 840M		ryzen ai 5 340;ryzenai5340	APU with integrated Radeon 840M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 5 430	RDNA3.5	gfx1152	Radeon 840M		ryzen ai 5 430;ryzenai5430	APU with integrated Radeon 840M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 5 435	RDNA3.5	gfx1152	Radeon 840M		ryzen ai 5 435;ryzenai5435	APU with integrated Radeon 840M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 5 PRO 440	RDNA3.5	gfx1152	Radeon 840M		ryzen ai 5 pro 440;ryzenai5pro440	APU with integrated Radeon 840M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	cpu	AMD Ryzen 5000 series (Zen 3, desktop)	Zen 3			AM4: X570, B550, A520, X470, B450, X370, B350, A320	5600x;5700x;5800x;5800x3d;5900x;5950x;amd ryzen 5000 series (zen 3, desktop)	k10temp covers Family 19h (present in Linux v6.1 sources); amd_pstate (CPPC) available in Linux v6.1+ sources	https://www.amd.com/en/products/processors/chipsets/am4.html
+cpu	apu	AMD Ryzen 7 155	RDNA3	gfx1103	Radeon 740M		ryzen 7 155;ryzen7155	APU with integrated Radeon 740M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 7 165	RDNA3	gfx1103	Radeon 760M		ryzen 7 165;ryzen7165	APU with integrated Radeon 760M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 7 217	RDNA3	gfx1103	Radeon 740M		ryzen 7 217;ryzen7217	APU with integrated Radeon 740M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 7 249	RDNA3	gfx1103	Radeon 780M		ryzen 7 249;ryzen7249	APU with integrated Radeon 780M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 7 250	RDNA3	gfx1103	Radeon 780M		ryzen 7 250;ryzen7250	APU with integrated Radeon 780M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 7 253	RDNA3	gfx1103	Radeon 780M		ryzen 7 253;ryzen7253	APU with integrated Radeon 780M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 7 260	RDNA3	gfx1103	Radeon 780M		ryzen 7 260;ryzen7260	APU with integrated Radeon 780M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 7 345	RDNA3.5	gfx1152	Radeon 840M		ryzen ai 7 345;ryzenai7345	APU with integrated Radeon 840M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 7 350	RDNA3.5	gfx1152	Radeon 860M		ryzen ai 7 350;ryzenai7350	APU with integrated Radeon 860M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 7 445	RDNA3.5	gfx1152	Radeon 840M		ryzen ai 7 445;ryzenai7445	APU with integrated Radeon 840M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 7 450	RDNA3.5	gfx1152	Radeon 860M		ryzen ai 7 450;ryzenai7450	APU with integrated Radeon 860M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 7 7840U	RDNA3	gfx1103	Radeon 780M		ryzen 7 7840u;ryzen77840u	APU with integrated Radeon 780M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	cpu	AMD Ryzen 7000 series (Zen 4, desktop)	Zen 4			AM5: X870E, X870, B850, B840, X670E, X670, A620	7600x;7700x;7800x3d;7900x;7950x;7950x3d;amd ryzen 7000 series (zen 4, desktop)	k10temp covers Family 19h (present in Linux v6.1 sources); amd_pstate (CPPC) available in Linux v6.1+ sources	https://www.amd.com/en/products/processors/chipsets/am5.html
+cpu	cpu	AMD Ryzen 8000G series (Zen 4 APU, desktop)	Zen 4			AM5: X870E, X870, B850, B840, X670E, X670, A620	8500g;8600g;8700g;amd ryzen 8000g series (zen 4 apu, desktop)	k10temp covers Family 19h (present in Linux v6.1 sources); amd_pstate (CPPC) available in Linux v6.1+ sources	https://www.amd.com/en/products/processors/chipsets/am5.html
+cpu	apu	AMD Ryzen 9 180	RDNA3	gfx1103	Radeon 780M		ryzen 9 180;ryzen9180	APU with integrated Radeon 780M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen 9 270	RDNA3	gfx1103	Radeon 780M		ryzen 9 270;ryzen9270	APU with integrated Radeon 780M (RDNA3)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 9 365	RDNA3.5	gfx1150	Radeon 880M		ryzen ai 9 365;ryzenai9365	APU with integrated Radeon 880M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 9 465	RDNA3.5	gfx1150	Radeon 880M		ryzen ai 9 465;ryzenai9465	APU with integrated Radeon 880M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 9 HX 370	RDNA3.5	gfx1150	Radeon 890M		ryzen ai 9 hx 370;ryzenai9hx370	APU with integrated Radeon 890M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 9 HX 375	RDNA3.5	gfx1150	Radeon 890M		ryzen ai 9 hx 375;ryzenai9hx375	APU with integrated Radeon 890M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 9 HX 470	RDNA3.5	gfx1150	Radeon 890M		ryzen ai 9 hx 470;ryzenai9hx470	APU with integrated Radeon 890M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI 9 HX 475	RDNA3.5	gfx1150	Radeon 890M		ryzen ai 9 hx 475;ryzenai9hx475	APU with integrated Radeon 890M (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	cpu	AMD Ryzen 9000 series (Zen 5, desktop)	Zen 5			AM5: X870E, X870, B850, B840, X670E, X670, A620	9600x;9700x;9900x;9900x3d;9950x;9950x3d;amd ryzen 9000 series (zen 5, desktop)	k10temp covers Family 1Ah (present in Linux v6.6 sources, absent in v6.1); amd_pstate (CPPC) available in Linux v6.1+ sources	https://www.amd.com/en/products/processors/chipsets/am5.html
+cpu	apu	AMD Ryzen AI Max PRO 380	RDNA3.5	gfx1151	Radeon 8040S		ryzen ai max pro 380;ryzenaimaxpro380	APU with integrated Radeon 8040S (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI Max 385	RDNA3.5	gfx1151	Radeon 8050S		ryzen ai max 385;ryzenaimax385	APU with integrated Radeon 8050S (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI Max 390	RDNA3.5	gfx1151	Radeon 8050S		ryzen ai max 390;ryzenaimax390	APU with integrated Radeon 8050S (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI Max PRO 485	RDNA3.5	gfx1151	Radeon 8050S		ryzen ai max pro 485;ryzenaimaxpro485	APU with integrated Radeon 8050S (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI Max PRO 490	RDNA3.5	gfx1151	Radeon 8050S		ryzen ai max pro 490;ryzenaimaxpro490	APU with integrated Radeon 8050S (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI Max+ 388	RDNA3.5	gfx1151	Radeon 8060S		ryzen ai max+ 388;ryzenaimax+388	APU with integrated Radeon 8060S (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI Max+ 392	RDNA3.5	gfx1151	Radeon 8060S		ryzen ai max+ 392;ryzenaimax+392	APU with integrated Radeon 8060S (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI Max+ 395	RDNA3.5	gfx1151	Radeon 8060S		ryzen ai max+ 395;ryzenaimax+395	APU with integrated Radeon 8060S (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+cpu	apu	AMD Ryzen AI Max+ PRO 495	RDNA3.5	gfx1151	Radeon 8065S		ryzen ai max+ pro 495;ryzenaimax+pro495	APU with integrated Radeon 8065S (RDNA3.5)	https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon PRO V620	RDNA2	gfx1030			pro v620;prov620		https://rocm.docs.amd.com/projects/install-on-linux/en/develop/reference/system-requirements.html
+gpu	pro	AMD Radeon PRO V710	RDNA3	gfx1101			pro v710;prov710		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	radeon	AMD Radeon PRO VII	GCN5.1	gfx906			pro vii;provii		https://rocm.docs.amd.com/projects/install-on-linux/en/develop/reference/system-requirements.html
+gpu	radeon	AMD Radeon PRO W6800	RDNA2	gfx1030			pro w6800;prow6800		https://rocm.docs.amd.com/projects/install-on-linux/en/develop/reference/system-requirements.html
+gpu	pro	AMD Radeon PRO W7700	RDNA3	gfx1101			pro w7700;prow7700		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	pro	AMD Radeon PRO W7800	RDNA3	gfx1100			pro w7800;prow7800		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	pro	AMD Radeon PRO W7800 48GB	RDNA3	gfx1100			pro w7800 48gb;prow780048gb		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	pro	AMD Radeon PRO W7900	RDNA3	gfx1100			pro w7900;prow7900		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	pro	AMD Radeon PRO W7900 Dual Slot	RDNA3	gfx1100			pro w7900 dual slot;prow7900dualslot		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
+gpu	pro	AMD Radeon PRO W7900D	RDNA3	gfx1100			pro w7900d;prow7900d		https://rocm.docs.amd.com/en/latest/reference/gpu-specs.html
