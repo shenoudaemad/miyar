@@ -12,14 +12,19 @@ use miyar::fixtures;
 use miyar::linux_sysfs::{collect, parse_dpm_table};
 use miyar::report::{build, Level};
 use std::path::{Path, PathBuf};
+use std::sync::Once;
 
 /// The fixture trees are written by the crate itself (`miyar fixtures`), so the
-/// test data cannot drift from what users get.
+/// test data cannot drift from what users get. `Once` matters: the tests in this
+/// binary run in parallel, and without it one thread can read the tree while
+/// another is still writing it.
+static FIXTURES: Once = Once::new();
+
 fn fixture(name: &str) -> PathBuf {
     let base = std::env::temp_dir().join(format!("miyar-fixtures-{}", std::process::id()));
-    if !base.exists() {
+    FIXTURES.call_once(|| {
         fixtures::write_all(&base).expect("write fixtures");
-    }
+    });
     base.join(name)
 }
 
