@@ -1,0 +1,14 @@
+# ROCm 7.2.1 - supported AMD Ryzen APUs (ROCm on Ryzen support matrix)
+# source: https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/compatibility/compatibilityryz/native_linux/native_linux_compatibility.html
+# captured: 2026-12-22
+
+Supported AMD Ryzen hardware for ROCm 7.2.1 (gfx1150, gfx1151):
+  AMD Ryzen AI Max+ 395
+  AMD Ryzen AI Max 390
+  AMD Ryzen AI Max 385
+  AMD Ryzen AI 9 HX 375
+  AMD Ryzen AI 9 HX 370
+  AMD Ryzen AI 9 365
+  AMD Ryzen AI 9 HX 475
+  AMD Ryzen AI 9 HX 470
+  AMD Ryzen AI 9 465
