@@ -1,0 +1,28 @@
+[package]
+name = "miyar"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Open AMD control panel for Linux and Windows: ROCm/amdgpu compatibility answers, live sysfs sensors and machine reports for Radeon GPUs and Ryzen CPUs"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/shenouda/miyar"
+keywords = ["amd", "rocm", "radeon", "ryzen", "sysfs"]
+categories = ["command-line-utilities", "hardware-support"]
+
+[lib]
+name = "miyar"
+path = "src/lib.rs"
+
+[[bin]]
+name = "miyar"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
